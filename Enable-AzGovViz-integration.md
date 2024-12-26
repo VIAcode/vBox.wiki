@@ -7,6 +7,8 @@ To enable this integration please complete step below:
 
 ## Grant Application permissions
 ## Grant Management Group pemrissions
+vBox needs read-only acces to a root management group in your tenant, please assign "Reader" role to vBox Service Principal on a root management group scope.
+
 To assign the "Reader" role to a user or group at the Root Management Group level in Azure, follow these steps:
 
 **Prerequisites:**
