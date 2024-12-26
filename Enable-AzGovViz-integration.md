@@ -5,8 +5,8 @@ Azure Governance Visualizer(**AzGovViz**) is a PowerShell based script that iter
 
 To enable this integration please complete step below:
 
-## Grant Application permissions
-## Grant Management Group pemrissions
+## Grant Application permissions [Customer]
+## Grant Management Group pemrissions [Customer]
 vBox needs read-only acces to a root management group in your tenant, please assign "Reader" role to vBox Service Principal on a root management group scope.
 
 To assign the "Reader" role to a user or group at the Root Management Group level in Azure, follow these steps:
@@ -60,4 +60,4 @@ To assign the "Reader" role to a user or group at the Root Management Group leve
 
 By following these steps, you can assign the "Reader" role to a user or group at the Root Management Group level in Azure, providing them with read-only access to all resources within your directory.
 
-## Enable feature in vBox
+## Enable feature in vBox [MSP Engineer]
