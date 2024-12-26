@@ -1,3 +1,10 @@
+## What is AzGovViz?
+Azure Governance Visualizer(**AzGovViz**) is a PowerShell based script that iterates through your Azure Tenant's Management Group hierarchy, starting from the root Management Group down to the Subscription, Resource Group and Resource level. It collects data from various Azure APIs including Azure ARM, Microsoft Graph and Storage.
+
+**vBox** integrates execution of AzGovViz tool and presents it's output as a recommendations to improve your Operational Excellence.
+
+To enable this integration please complete step below:
+
 ## Grant Application permissions
 ## Grant Management Group pemrissions
 To assign the "Reader" role to a user or group at the Root Management Group level in Azure, follow these steps:
