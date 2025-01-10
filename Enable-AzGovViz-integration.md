@@ -69,7 +69,7 @@ By following these steps, you can assign the "Reader" role to a user or group at
 ## Enable feature in vBox [MSP Engineer]
  *  Go to Customer Profile page
  *  Click on **Subscription Plan** wizard's step
- *  In the **"Operations"** section of selecte plan check the "Include AzGovViz" checkbox.
+ *  In the **"Operations"** section of the selected plan check the "Include AzGovViz" checkbox.
  *  Click **Complete** button 
 
 <img width="1512" alt="image" src="https://github.com/user-attachments/assets/185c802e-cdd8-4def-b447-09380a5c32b1" />
