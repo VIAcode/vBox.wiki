@@ -59,7 +59,7 @@ To assign the "Reader" role to a user or group at the Root Management Group leve
         
     *   In the **Assign access to** dropdown, choose **User, group, or service principal**.
         
-    *   Click on **Select members** and search for the user or group you wish to assign the role to.
+    *   Click on **Select members** and search for the "vBox Staging" Service Principal.
         
     *   Select the desired user or group and click **Select**.
         
