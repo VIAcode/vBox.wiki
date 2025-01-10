@@ -13,7 +13,7 @@ After first log-in to vBox you will see Application Consent approval window:
 
 *  Click **Accept** to grant consent to vBox Application.
 
-## Grant Management Group pemrissions [Customer]
+## Grant Management Group permission [Customer]
 vBox needs read-only acces to a root management group in your tenant, please assign "Reader" role to vBox Service Principal on a root management group scope.
 
 To assign the "Reader" role to a user or group at the Root Management Group level in Azure, follow these steps:
