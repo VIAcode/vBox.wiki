@@ -5,7 +5,7 @@ Azure Governance Visualizer(**AzGovViz**) is a PowerShell based script that iter
 
 To enable this integration please complete steps below:
 
-## Grant Application permissions [Customer]
+## Grant Application permissions
 
 *  Login to vBox application.
 After first log-in to vBox you will see Application Consent approval window: 
@@ -66,12 +66,4 @@ To assign the "Reader" role to a user or group at the Root Management Group leve
     *   Click **Review + assign** to finalize the role assignment.
 
 By following these steps, you can assign the "Reader" role to a user or group at the Root Management Group level in Azure, providing them with read-only access to all resources within your directory.
-
-## Enable feature in vBox [MSP Engineer]
- *  Go to Customer Profile page
- *  Click on **Subscription Plan** wizard's step
- *  In the **"Operations"** section of the selected plan check the "Include AzGovViz" checkbox.
- *  Click **Complete** button 
-
-<img width="1512" alt="image" src="https://github.com/user-attachments/assets/185c802e-cdd8-4def-b447-09380a5c32b1" />
 
