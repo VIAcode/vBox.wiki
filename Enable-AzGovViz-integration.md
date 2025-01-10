@@ -6,6 +6,11 @@ Azure Governance Visualizer(**AzGovViz**) is a PowerShell based script that iter
 To enable this integration please complete steps below:
 
 ## Grant Application permissions [Customer]
+
+After first log-in to vBox you will see Application Consent approval window: 
+<img width="442" alt="Consent After" src="https://github.com/user-attachments/assets/36d83425-a49b-4d9b-a5c9-0312670a7206" />
+Grant consent to requested permissions to use AzGovViz integration.
+
 ## Grant Management Group pemrissions [Customer]
 vBox needs read-only acces to a root management group in your tenant, please assign "Reader" role to vBox Service Principal on a root management group scope.
 
