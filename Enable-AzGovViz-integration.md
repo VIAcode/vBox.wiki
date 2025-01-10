@@ -9,6 +9,7 @@ To enable this integration please complete steps below:
 
 After first log-in to vBox you will see Application Consent approval window: 
 <img width="442" alt="Consent After" src="https://github.com/user-attachments/assets/36d83425-a49b-4d9b-a5c9-0312670a7206" />
+
 Grant consent to requested permissions to use AzGovViz integration.
 
 ## Grant Management Group pemrissions [Customer]
