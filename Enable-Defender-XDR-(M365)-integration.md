@@ -16,7 +16,7 @@ Microsoft Defender XDR helps security teams protect and detect their organizatio
 
 With the integrated Microsoft Defender XDR solution, security professionals can stitch together the threat signals that each of these products receive and determine the full scope and impact of the threat; how it entered the environment, what it's affected, and how it's currently impacting the organization. Microsoft Defender XDR takes automatic action to prevent or stop the attack and self-heal affected mailboxes, endpoints, and user identities.ge. [Learn More](https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender)
 
-**vBox** integrates execution of AzGovViz tool and presents it's output as a recommendations to improve your Operational Excellence.
+**vBox** uses Defender XDR  as a one of a data source for CIS M365 Foundation Benchmark report toshow relevant recommendations how to strengthen your MS Office 365 security.
 
 To enable this integration please complete steps below:
 
