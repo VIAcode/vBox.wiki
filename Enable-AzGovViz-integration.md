@@ -89,4 +89,5 @@ To assign the "Reader" role to a user or group at the Root Management Group leve
 
 By following these steps, you can assign the "Reader" role to a user or group at the Root Management Group level in Azure, providing them with read-only access to all resources within your directory.
 
+> [!IMPORTANT]  
 >Changes may take up to 10 minutes to apply, as some time is required for granted permissions to take effect across your entire Azure environment.
