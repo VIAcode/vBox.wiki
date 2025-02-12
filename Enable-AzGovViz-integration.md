@@ -32,10 +32,10 @@ Also list of azure resources(**inventory**) to further review:
 	*"UserAccessAdmin notGroup"
 	*"Guests with High permissions"
 * MS Entra ID and Management Groups inventory
-	*"AAD SPs type=ManagedIdentity"
-	*"AAD SPs type=Application"
-	*"External AAD SPs type=App"
-	*"Management Groups"
+	* "AAD SPs type=ManagedIdentity"
+	* "AAD SPs type=Application"
+	* "External AAD SPs type=App"
+	* "Management Groups"
 
 
 To enable this integration please complete steps below:
