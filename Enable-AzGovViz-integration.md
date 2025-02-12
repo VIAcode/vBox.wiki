@@ -19,10 +19,24 @@ At current moment following **recommendations** could be potentially triggered a
 * Review external service principals
 
 Also list of azure resources(**inventory**) to further review:
-* Policy inventory​
-* RBAC inventory​
-* Microsoft Entra ID inventory​
-* Management Groups inventory​
+* Policy inventories
+	"Policy assignments"
+	"Custom Policy definitions"
+	"Custom PolicySet definitions"
+* RBAC inventories
+	"Custom Role definitions"
+	"Classic Administrators"
+	"Role Assignment Entries"
+	"Roles for Assignments"
+	"Owner Assignments notGroup"
+	"UserAccessAdmin notGroup"
+	"Guests with High permissions"
+* MS Entra ID and Management Groups inventory
+	"AAD SPs type=ManagedIdentity"
+	"AAD SPs type=Application"
+	"External AAD SPs type=App"
+	"Management Groups"
+
 
 To enable this integration please complete steps below:
 
