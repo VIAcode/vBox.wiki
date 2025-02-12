@@ -3,7 +3,7 @@ Azure Governance Visualizer(**AzGovViz**) is a PowerShell based script that iter
 
 **vBox** integrates execution of AzGovViz tool and presents it's output as a recommendations to improve your Operational Excellence.
 
-At current moment following recommendations could be potentially triggered as part of "Operations" pillar in vBox:
+At current moment following **recommendations** could be potentially triggered as part of "Operations" pillar in vBox:
 
 * Review deprecated built-in policies
 * Review Orphaned Custom Policy definitions
@@ -17,6 +17,12 @@ At current moment following recommendations could be potentially triggered as pa
 * Check expired secrets and certificates 
 * Review orphaned Managed Identities
 * Review external service principals
+
+Also list of azure resources(**inventory**) to further review:
+* Policy inventory​
+* RBAC inventory​
+* Microsoft Entra ID inventory​
+* Management Groups inventory​
 
 To enable this integration please complete steps below:
 
