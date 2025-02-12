@@ -26,11 +26,11 @@ Also list of azure resources(**inventory**) to further review:
 * RBAC inventories
 	* "Custom Role definitions"
 	* "Classic Administrators"
-	*"Role Assignment Entries"
-	*"Roles for Assignments"
-	*"Owner Assignments notGroup"
-	*"UserAccessAdmin notGroup"
-	*"Guests with High permissions"
+	* "Role Assignment Entries"
+	* "Roles for Assignments"
+	* "Owner Assignments notGroup"
+	* "UserAccessAdmin notGroup"
+	* "Guests with High permissions"
 * MS Entra ID and Management Groups inventory
 	* "AAD SPs type=ManagedIdentity"
 	* "AAD SPs type=Application"
