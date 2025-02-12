@@ -3,6 +3,12 @@ Azure Governance Visualizer(**AzGovViz**) is a PowerShell based script that iter
 
 **vBox** integrates execution of AzGovViz tool and presents it's output as a recommendations to improve your Operational Excellence.
 
+At current moment following recommendations could be potentially triggered as part of "Operations" pillar in vBox:
+
+df
+![image](https://github.com/user-attachments/assets/a1c5c6b2-4f61-4341-b0df-bca543f4ddac)
+
+
 To enable this integration please complete steps below:
 
 ## Grant Application permissions
