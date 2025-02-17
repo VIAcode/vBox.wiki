@@ -50,7 +50,7 @@ After succesful login to your organisation you will see Application Consent appr
 *  Click **Accept** to grant consent to vBox Application.
 
 ## Grant Management Group permission
-vBox needs read-only acces to a root management group in your tenant, please assign "Reader" role to  "Vbox Advanced Data Reader "  Service Principal created on a [step 1](https://github.com/VIAcode/vBox/wiki/Enable-AzGovViz-integration#grant-application-permissions)  on a root management group scope.
+vBox needs read-only acces to a root management group in your tenant, please assign "Reader" role to  "Vbox Advanced Data Reader"  Service Principal created after accepting consent on a step [Grant Application permissions](https://github.com/VIAcode/vBox/wiki/Enable-AzGovViz-integration#grant-application-permissions)  on a root management group scope.
 
 To assign the "Reader" role to a user or group at the Root Management Group level in Azure, follow these steps:
 
