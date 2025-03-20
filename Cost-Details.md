@@ -7,9 +7,9 @@ This feature includes two pages:
 - **Cost Details**  
 - **Resources Cost**  
 
-## Cost Details  
+## Cost Details page 
 
-### Cost KPI Panel  
+### Cost KPI panel  
 
 The panel at the top of the page displays key numbers related to Azure spend for your infrastructure:  
 
@@ -18,7 +18,7 @@ The panel at the top of the page displays key numbers related to Azure spend for
 - **Change** – The amount showing how total cost changed from the baseline to comparison periods.  
 - **Average /day** – The average total infrastructure cost per day within the comparison period.  
 
-### Cost Data Grid  
+### Cost data grid  
 
 This page contains a table with Azure cost grouped by one of the following options:  
 
@@ -47,11 +47,11 @@ Users can switch between **Amortized** and **Actual Cost**, where amortized cost
 
 ---
 
-## Resources Cost  
+## Resources Cost page 
 
 Displays the cost at the resource level for the group chosen on the **Cost Details** page.  
 
-### Cost KPI Panel  
+### Cost KPI panel  
 
 The panel at the top of the page shows key numbers related to the group selected on the **Cost Details** page:  
 
@@ -60,7 +60,7 @@ The panel at the top of the page shows key numbers related to the group selected
 - **Change** – The amount showing how the cost of the selected group changed from the baseline to comparison periods.  
 - **Average /day** – The average cost per day within the comparison period.  
 
-### Cost Data Grid  
+### Cost data grid  
 
 This page contains a table with resources and their costs grouped by one of the following options:  
 
