@@ -42,7 +42,7 @@ Also list of azure resources(**inventory**) to further review:
 
 ### Grant Application permissions
 
-Grant application permissions, see [Advanced Application Consent](https://github.com/VIAcode/vBox/wiki/Advanced-Application-Consent).
+Approve advanced application consent, see [Advanced Application Consent](https://github.com/VIAcode/vBox/wiki/Advanced-Application-Consent).
 
 ### Grant Management Group permission
 vBox needs read-only acces to a root management group in your tenant, please assign "Reader" role to  "Vbox Advanced Data Reader"  Service Principal created after accepting consent on a step [Grant Application permissions](https://github.com/VIAcode/vBox/wiki/AzGovViz-integration#grant-application-permissions)  on a root management group scope.
