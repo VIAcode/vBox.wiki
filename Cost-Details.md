@@ -11,7 +11,6 @@ This feature includes two pages:
 
 ### Cost KPI panel  
 
-<img width="1394" height="210" alt="image" src="https://github.com/user-attachments/assets/6c059e15-fe01-40a3-9861-48cb1b8098f7" />
 
 The panel at the top of the page displays key numbers related to Azure spend for your infrastructure:  
 
@@ -22,7 +21,7 @@ The panel at the top of the page displays key numbers related to Azure spend for
 
 ### Cost data grid  
 
-<img width="1369" height="413" alt="image" src="https://github.com/user-attachments/assets/65c7828c-f39d-4ad3-9f99-aceeabfb779e" />
+<img width="900" height="271" alt="image" src="https://github.com/user-attachments/assets/65c7828c-f39d-4ad3-9f99-aceeabfb779e" />
 
 
 This page contains a table with Azure cost grouped by one of the following options:  
@@ -58,7 +57,7 @@ Displays the cost at the resource level for the group chosen on the **Cost Detai
 
 ### Cost KPI panel  
 
-<img width="1389" height="264" alt="image" src="https://github.com/user-attachments/assets/c06f34c6-fd32-464c-904b-30e18d8dcd0c" />
+<img width="900" height="171" alt="image" src="https://github.com/user-attachments/assets/c06f34c6-fd32-464c-904b-30e18d8dcd0c" />
 
 The panel at the top of the page shows key numbers related to the group selected on the **Cost Details** page:  
 
