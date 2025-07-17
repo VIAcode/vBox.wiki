@@ -68,7 +68,7 @@ The panel at the top of the page shows key numbers related to the group selected
 
 ### Cost data grid  
 
-<img width="1362" height="424" alt="image" src="https://github.com/user-attachments/assets/5a9cc083-20cb-4eca-b3da-5e2012d99bc6" />
+<img width="900" height="280" alt="image" src="https://github.com/user-attachments/assets/5a9cc083-20cb-4eca-b3da-5e2012d99bc6" />
 
 This page contains a table with resources and their costs grouped by one of the following options:  
 
