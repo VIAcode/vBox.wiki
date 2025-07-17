@@ -11,6 +11,7 @@ This feature includes two pages:
 
 ### Cost KPI panel  
 
+<img width="900" height="121" alt="image" src="https://github.com/user-attachments/assets/c2aaf4fe-d471-49e6-9d80-0596476edae7" />
 
 The panel at the top of the page displays key numbers related to Azure spend for your infrastructure:  
 
