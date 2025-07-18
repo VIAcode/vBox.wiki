@@ -40,4 +40,7 @@ Group recommendations by "Control" to see Potential Score Increase for each Cont
 
 <img width="900" height="484" alt="image" src="https://github.com/user-attachments/assets/adac5f19-3732-4f93-9977-1dc345f917b7" />
 
+### Main Dashboard
+Dashboard contains line chart that shows historical changes of Observability Score value over time 
+<img width="900" height="304" alt="image" src="https://github.com/user-attachments/assets/ea87fd07-850d-47f3-862b-e4b817538f73" />
 
