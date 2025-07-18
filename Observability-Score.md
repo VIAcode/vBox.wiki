@@ -5,7 +5,8 @@ Each fully addressed recommendation—where no affected resources remain—contr
 
 
 ## Controls and Recommendations
-
+This is the list of controls and recommendations that affects Observability Score.
+All recommendations in each Control must be completed to get Maximum Points and increase Observability Score %.
 
 | **Control**             | **Max Points** | **Recommendations**                                                                                                                                                          |
 |--------------------------|----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
