@@ -7,7 +7,7 @@ Each fully addressed recommendation—where no affected resources remain—contr
 ## Controls and Recommendations
 
 
-| **Category**             | **Max Points** | **Recommendations**                                                                                                                                                          |
+| **Control**             | **Max Points** | **Recommendations**                                                                                                                                                          |
 |--------------------------|----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | **1. API**               | 6              | - Enable API specification static analysis to ensure compliance with your organization's API style guide                                                                      |
 | **2. Availability**      | 12             | - Create an Azure Service Health alert  <br> - Setup endpoints availability monitoring <br> - Create an Azure Resource Health alert                                           |
