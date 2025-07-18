@@ -20,8 +20,13 @@ All recommendations in each Control must be completed to get Maximum Points and 
 | **8. Network**           | 6              | - Enable Traffic Analytics to view insights into traffic patterns across Azure resources <br> - Upgrade from NSG flow log to Virtual Network flow log <br> - Configure Connection Monitor for ExpressRoute Gateway <br> - Configure Connection Monitor for ExpressRoute |
 | **9. VM Health**         | 6              | - Install SQL best practices assessment on your SQL VM <br> - Enable Azure Virtual Machine Scale Set (VMSS) application health monitoring                                      |
 
-## KPI Panel on Operations Recommendations page
+## Operations Recommendations page
+### KPI Panel
 
 <img width="900" height="205" alt="image" src="https://github.com/user-attachments/assets/daed96e9-38e6-41d2-8f98-f36ecf394592" />
+
+### Data Grid
+
+<img width="900" height="484" alt="image" src="https://github.com/user-attachments/assets/adac5f19-3732-4f93-9977-1dc345f917b7" />
 
 
