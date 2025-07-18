@@ -30,7 +30,7 @@ Observability Score is part of Operations Assessment and will be calculated auto
 ## Where to see it ?
 ### Operations Recommendations page
 
-Very first KPI on the top panel shows current value and diff for the last 30 days for Observability score. 
+Very first KPI on the top panel shows current value and diff for the last 30 days for Observability Score. 
 
 <img width="900" height="205" alt="image" src="https://github.com/user-attachments/assets/daed96e9-38e6-41d2-8f98-f36ecf394592" />
 
