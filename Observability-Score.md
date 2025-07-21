@@ -1,5 +1,5 @@
 ## What is "Observability Score" ?
-It is a new KPI under the "Operations" pillar to reflect the current state of monitoring based on VIAcode best practices. The Observability Score ranges from 0% to 100% and is calculated using the status of key monitoring recommendations. 
+It is a KPI under the "Operations" pillar to reflect the current state of monitoring based on vBox best practices. The Observability Score ranges from 0% to 100% and is calculated using the status of key monitoring recommendations. 
 
 Each fully addressed recommendation—where no affected resources remain—contributes to the overall score, helping track implementation progress and monitoring maturity.
 
