@@ -12,7 +12,7 @@ Secure Score consist of following sub scores:
 ## How Secure Scores are calculated
 
 ### Infrastructure
-Secure Score: Infrastructure relies on Microsoft Defender for Cloud internal calculation and uses it as a data source.
+"Secure Score: Infrastructure" relies on Microsoft Defender for Cloud internal calculation and uses it as a data source.
 It calculates on a "Security control" level. The equation for determining the score for a security control is:
 
 <img width="628" height="43" alt="image" src="https://github.com/user-attachments/assets/84a7c0de-a65f-441a-9f26-b3b1ee21deda" />
