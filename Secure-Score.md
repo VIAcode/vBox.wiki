@@ -9,7 +9,13 @@ Secure Score consist of following sub scores:
 
 <img width="900" height="325" alt="image" src="https://github.com/user-attachments/assets/3dddef07-7a8d-4c83-82ac-f2bf946c4c9d" />
 
-## How recommended actions are scored
-Each recommended action is worth some points, and most are scored in a binary fashion. If you implement the recommended action, like create a new policy or turn on a specific setting, you get 100% of the points. For other recommended actions, points are given as a percentage of the total configuration.
+## How Secure Score are scored
+Total Secure Score
+
+### Infrasctructure
+
+
+### Apps, Identity, Data, Devices
+Each recommendation is worth some points, and most are scored in a binary fashion. If you implement the recommended action, like create a new policy or turn on a specific setting, you get 100% of the points. For other recommended actions, points are given as a percentage of the total configuration.
 
 For example, a recommended action states you get 10 points by protecting all your users with multifactor authentication. You only have 50 of 100 total users protected, so you'd get a partial score of five points (50 protected / 100 total * 10 max pts = 5 pts).
