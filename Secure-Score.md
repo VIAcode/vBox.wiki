@@ -9,10 +9,11 @@ Secure Score consist of following sub scores:
 
 <img width="900" height="325" alt="image" src="https://github.com/user-attachments/assets/3dddef07-7a8d-4c83-82ac-f2bf946c4c9d" />
 
-## How Secure Score are scored
-Total Secure Score
+## How Secure Scores are calculated
+Total "Secure Score" is an average value between 
 
-### Infrasctructure
+### Infrastructure
+Secure Score: Infrastructure relies on Microsoft Defender for Cloud internal calculation
 
 
 ### Apps, Identity, Data, Devices
