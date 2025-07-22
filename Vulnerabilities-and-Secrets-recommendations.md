@@ -14,4 +14,6 @@ Following recommendations were inverted so that each finding(check) inside it be
 1. Vulnerabilities in security configuration on your Linux machines should be remediated (powered by Guest Configuration)
 1. Vulnerabilities in security configuration on your Windows machines should be remediated (powered by Guest Configuration)
 
+This allows more granular vulnerability issues addressing and transparent vBox task management.
+
 Link to full list (~2000) of newly added recommendations : [Vulnerability-Findings-Recommendations.xlsx](https://github.com/VIAcode/vBox/blob/main/Docs/Security/Vulnerability-Findings-Recommendations.xlsx)
