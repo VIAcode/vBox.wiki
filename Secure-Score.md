@@ -44,4 +44,4 @@ Secure Score = (Infrastructure + Defender XDR Scores) / 2
 
 For "Defender XDR Integration" setup instruction, see [MS Defender XDR integration](https://github.com/VIAcode/vBox/wiki/MS-Defender-XDR-integration)
 
-
+##Where to see it ?
