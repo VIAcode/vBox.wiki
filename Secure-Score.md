@@ -55,7 +55,7 @@ KPI Panel contains Secure Score current value with sub secure score breakdown
 
 It's possible to filter list of recommendations by selecting "Secure Score: X " scope where x one of the sub secure scores, to see only recommendations that affect the specific score.
 
-Potential Score Increase columns shows how much it will impact the score once completed:
+Potential Score Increase column shows how much it will impact the score once completed:
 
 <img width="900" height="416" alt="image" src="https://github.com/user-attachments/assets/f80a9b80-af7a-46e1-89e7-60c4bcda48a9" />
 
