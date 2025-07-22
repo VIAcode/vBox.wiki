@@ -12,7 +12,9 @@ Secure Score consist of following sub scores:
 ## How Secure Scores are calculated
 
 ### Infrastructure
-"Secure Score: Infrastructure" relies on Microsoft Defender for Cloud internal calculation and uses it as a data source.
+
+**"Secure Score: Infrastructure" relies on Microsoft Defender for Cloud internal calculation and uses it as a data source.**
+
 It calculates on a "Security control" level. The equation for determining the score for a security control is:
 
 <img width="628" height="43" alt="image" src="https://github.com/user-attachments/assets/84a7c0de-a65f-441a-9f26-b3b1ee21deda" />
@@ -22,11 +24,17 @@ The current score for each control is a measure of the status of the resources w
 For example, the maximum score of 6 is divided by 78 because that's the sum of the healthy and unhealthy resources. So, 6 / 78 = 0.0769. Multiplying that by the number of healthy resources (4) results in the current score: 0.0769 * 4 = 0.31.
 
 ### Apps, Identity, Data, Devices
+**These secure scores values are getting from Microsoft Defender XDR product.**
+
 Each recommendation is worth some points, and most are scored in a binary fashion. If you implement the recommended action, like create a new policy or turn on a specific setting, you get 100% of the points. For other recommended actions, points are given as a percentage of the total configuration. 
 
 For example, a recommended action states you get 10 points by protecting all your users with multifactor authentication. You only have 50 of 100 total users protected, so you'd get a partial score of five points (50 protected / 100 total * 10 max pts = 5 pts).
 
 ### Total Secure Score  
 Total "Secure Score" is an average value between Infrastructure Score and summarized score for Apps, Identity, Data, Devices 
+
+Secure Score = (Infrastructure + Defender XDR Scores) / 2
+
+
 
 
