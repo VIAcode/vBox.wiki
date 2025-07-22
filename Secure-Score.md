@@ -49,4 +49,16 @@ For "Defender XDR Integration" setup instruction, see [MS Defender XDR integrati
 There is a Secure Score widget on Security Summary page that displays current Secure Score value, last 30 days change and sub secure scores breakdown:
 <img width="900" height="600" alt="image" src="https://github.com/user-attachments/assets/f9c5cf80-342a-4e90-a777-52a711bd8f8e" />
 
+### Security Recommendations
+KPI Panel contains Secure Score current value with sub secure score breakdown
+<img width="900" height="421" alt="image" src="https://github.com/user-attachments/assets/235aa54c-cc04-4a9a-8b8c-cb0b72bc16a5" />
+
+It's possible to filter list of recommendations by selecting "Secure Score: X " scope where x one of the sub secure scores, to see only recommendations that affect the specific score.
+
+Potential Score Increase columns shows how much it will impact the score once completed:
+
+<img width="900" height="416" alt="image" src="https://github.com/user-attachments/assets/f80a9b80-af7a-46e1-89e7-60c4bcda48a9" />
+
+
+
 
