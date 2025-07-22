@@ -1,6 +1,7 @@
 ## What is "Secure Score" ?
 Secure Score KPI is a measurement of organization's security posture within the Microsoft ecosystem. It provides a numerical score and actionable recommendations to help proactively improve your security defenses and reduce risk. A higher score indicates a stronger security posture and better protection against threats. 
-Secure Score consist of following sub scores:
+
+**Secure Score** consist of following sub scores:
 1. Infrastructure
 1. Apps
 1. Identity
