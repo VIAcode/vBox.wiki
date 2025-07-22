@@ -47,6 +47,6 @@ For "Defender XDR Integration" setup instruction, see [MS Defender XDR integrati
 ## Where to see it ?
 ### Security Summary
 There is a Secure Score widget on Security Summary page that displays current Secure Score value, last 30 days change and sub secure scores breakdown:
-<img width="900" height="661" alt="image" src="https://github.com/user-attachments/assets/f9c5cf80-342a-4e90-a777-52a711bd8f8e" />
+<img width="900" height="600" alt="image" src="https://github.com/user-attachments/assets/f9c5cf80-342a-4e90-a777-52a711bd8f8e" />
 
 
