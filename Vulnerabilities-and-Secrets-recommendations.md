@@ -1,1 +1,1 @@
-Link to full list of newly added recommendations : (Vulnerability-Findings-Recommendations)[Docs/Security/Vulnerability-Findings-Recommendations.xlsx}
+Link to full list of newly added recommendations : [Vulnerability-Findings-Recommendations.xlsx](https://github.com/VIAcode/vBox/blob/main/Docs/Security/Vulnerability-Findings-Recommendations.xlsx)
