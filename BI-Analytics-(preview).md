@@ -16,7 +16,10 @@ To enable BI Analytics feature you need to turn on corresponding feature on a Cu
 
 <img width="369" height="374" alt="image" src="https://github.com/user-attachments/assets/4be1fd6d-a56a-4b20-97f4-7fd6abd5fbc9" />
 
-### Cost Summary
+### Main Dashboard
 
-<img width="1196" height="641" alt="image" src="https://github.com/user-attachments/assets/0bbe581d-e0f0-49ef-a60a-512ef8c0fb60" />
+<img width="900" height="483" alt="image" src="https://github.com/user-attachments/assets/6f6b1eff-6d30-4b8c-8f8c-581ab7587099" />
+
+
+
 
