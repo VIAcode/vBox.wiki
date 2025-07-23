@@ -22,6 +22,10 @@ Main Dashboard, Cost Summary, Security Summary and Operations Summary(soon).
 <img width="900" height="482" alt="image" src="https://github.com/user-attachments/assets/c641f3bb-9c2c-414c-a355-2f0e0cf52507" />
 
 ### Security Summary
+
+<img width="900" height="481" alt="image" src="https://github.com/user-attachments/assets/1208a81b-c325-4050-85ce-412ee5debc66" />
+
+
 ### Operation Summary
 Planned charts:
 * Observability Score KPI with diff 
