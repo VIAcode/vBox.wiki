@@ -12,14 +12,26 @@ Metabase connects to various data sources, allowing users to create dashboards, 
 ## Embedded BI-Reports
 At current moment vBox supports following [static embedded](https://www.metabase.com/docs/latest/embedding/static-embedding) dashboards:
 Main Dashboard, Cost Summary, Security Summary and Operations Summary(soon).
-To enable BI Analytics feature you need to turn on corresponding feature on a Customer:
-
-<img width="369" height="374" alt="image" src="https://github.com/user-attachments/assets/4be1fd6d-a56a-4b20-97f4-7fd6abd5fbc9" />
 
 ### Main Dashboard
 
 <img width="900" height="483" alt="image" src="https://github.com/user-attachments/assets/6f6b1eff-6d30-4b8c-8f8c-581ab7587099" />
 
+### Cost Summary
+### Security Summary
+### Operation Summary
+Planned charts:
+* Observability Score KPI with diff 
+* Observability Score trend chart
+* Potential Observability Score Increase 
+* Backup jobs completion % 
+* Active recommendations 
+<img width="359" height="317" alt="image" src="https://github.com/user-attachments/assets/843dc9f9-7c82-49d4-8614-901d5d08d03a" />
+
+
+## How to enable BI Analytics in vBox ?
+To enable BI Analytics feature you need to turn on corresponding feature on a Customer:
+<img width="369" height="374" alt="image" src="https://github.com/user-attachments/assets/4be1fd6d-a56a-4b20-97f4-7fd6abd5fbc9" />
 
 
 
