@@ -33,9 +33,26 @@ Main Dashboard, Cost Summary, Security Summary and Operations Summary(soon).
 
 <img width="900" height="482" alt="image" src="https://github.com/user-attachments/assets/c641f3bb-9c2c-414c-a355-2f0e0cf52507" />
 
+**Charts** :
+* Projected Annual Cost $
+* Annual Potential Saving %
+* Annual Potential Saving $
+* Cost Recommendations Strategies
+* Cost By Service Name
+* Overall Tag Coverage
+* Budget by Subscription
+
+
 ### Security Summary
 
 <img width="900" height="481" alt="image" src="https://github.com/user-attachments/assets/1208a81b-c325-4050-85ce-412ee5debc66" />
+
+**Charts** :
+* Secure Score
+* Secure Score: Infrastructure
+* Security Benchmark
+* Secure Score: Infrastructure Controls
+* Resource Health: Infrastructure
 
 
 ### Operation Summary
