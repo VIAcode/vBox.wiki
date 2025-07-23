@@ -15,8 +15,10 @@ Main Dashboard, Cost Summary, Security Summary and Operations Summary(soon).
 
 ### Main Dashboard
 
+
 <img width="900" height="483" alt="image" src="https://github.com/user-attachments/assets/6f6b1eff-6d30-4b8c-8f8c-581ab7587099" />
-Charts included:
+
+**Charts** :
 * Cost Details
 * Savings Potential %
 * Secure Score: Infrastructure
@@ -24,6 +26,7 @@ Charts included:
 * Backup Jobs %
 * Monitoring Coverage %
 * Active Recommendations
+
 
 
 ### Cost Summary
