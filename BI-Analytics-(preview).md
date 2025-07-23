@@ -19,7 +19,7 @@ Main Dashboard, Cost Summary, Security Summary and Operations Summary(soon).
 
 ### Cost Summary
 
-<img width="900" height="482" alt="image" src="https://github.com/user-attachments/assets/86d1d5f7-c487-40c1-8908-2e19ae49e5ea" />
+<img width="900" height="482" alt="image" src="https://github.com/user-attachments/assets/c641f3bb-9c2c-414c-a355-2f0e0cf52507" />
 
 ### Security Summary
 ### Operation Summary
