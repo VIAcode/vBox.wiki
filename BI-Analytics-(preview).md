@@ -37,7 +37,7 @@ Planned charts:
 
 
 ## How to enable BI Analytics in vBox ?
-To enable BI Analytics feature you need to turn on corresponding feature on a Customer:
+To enable BI Analytics feature you need to turn on corresponding setting on a Customer:
 <img width="369" height="374" alt="image" src="https://github.com/user-attachments/assets/4be1fd6d-a56a-4b20-97f4-7fd6abd5fbc9" />
 
 
