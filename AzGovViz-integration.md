@@ -42,10 +42,10 @@ Additionally, the following Azure resources (**inventory**) are available for fu
 
 ### Grant Application permissions
 
-Approve advanced application consent, see [Advanced Application Consent](https://github.com/VIAcode/vBox/wiki/Advanced-Application-Consent).
+Approve advanced application consent, see [Advanced Application Consent](https://github.com/vBox-Cloud/vbox-docs/wiki/Advanced-Application-Consent).
 
 ### Grant Management Group permission
-vBox needs read-only access to the root management group in your tenant. Please assign the "Reader" role to the "vBox Advanced Data Reader" Service Principal created after accepting consent in the [Grant Application permissions](https://github.com/VIAcode/vBox/wiki/AzGovViz-integration#grant-application-permissions) step at the root management group scope.
+vBox needs read-only access to the root management group in your tenant. Please assign the "Reader" role to the "vBox Advanced Data Reader" Service Principal created after accepting consent in the [Grant Application permissions](https://github.com/vBox-Cloud/vbox-docs/wiki/AzGovViz-integration#grant-application-permissions) step at the root management group scope.
 
 To assign the "Reader" role to a user or group at the Root Management Group level in Azure, follow these steps:
 

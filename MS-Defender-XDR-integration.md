@@ -22,6 +22,6 @@ With the integrated Microsoft Defender XDR solution, security professionals can 
 
 ### Grant Application permissions
 
-Approve advanced application consent, see [Advanced Application Consent](https://github.com/VIAcode/vBox/wiki/Advanced-Application-Consent).
+Approve advanced application consent, see [Advanced Application Consent](https://github.com/vBox-Cloud/vbox-docs/wiki/Advanced-Application-Consent).
 
 

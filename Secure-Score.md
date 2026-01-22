@@ -42,7 +42,7 @@ Secure Score = (Infrastructure + Defender XDR Scores) / 2
 
 <img width="376" height="215" alt="image" src="https://github.com/user-attachments/assets/8b2da5b7-615f-40a1-9102-98b91629ee2e" />
 
-For "Defender XDR Integration" setup instruction, see [MS Defender XDR integration](https://github.com/VIAcode/vBox/wiki/MS-Defender-XDR-integration)
+For "Defender XDR Integration" setup instruction, see [MS Defender XDR integration](https://github.com/vBox-Cloud/vbox-docs/wiki/MS-Defender-XDR-integration)
 
 ## Where to See It
 ### Security Summary
