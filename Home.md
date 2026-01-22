@@ -68,6 +68,6 @@ Before getting started with vBox, ensure you have:
 
 ## 🆘 Need Help?
 
-- 📧 **Email**: [support@viacode.com](mailto:support@viacode.com)
-- 🐛 **Report Issues**: [GitHub Issues](https://github.com/VIAcode/vBox/issues)
-- 🌐 **Website**: [viacode.com](https://www.viacode.com)
+- 📧 **Email**: [support@vbox-cloud.com](mailto:support@vbox-cloud.com)
+- 🐛 **Report Issues**: [Live Board](https://viacode-vbox.changelogfy.com/en/boards)
+- 🌐 **Website**: [vBox-Cloud.com](https://www.vbox-cloud.com/)
