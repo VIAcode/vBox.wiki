@@ -6,6 +6,17 @@ This wiki provides documentation on vBox features, integrations, and configurati
 
 ---
 
+## 💡 Why vBox?
+
+| Benefit | Description |
+|---------|-------------|
+| 💰 **Reduce Cloud Spend** | Identify cost optimization opportunities with detailed cost analysis, baseline comparisons, and historical trend data |
+| 🔒 **Improve Security** | Track and improve your Secure Score with actionable recommendations from Microsoft Defender for Cloud and Defender XDR |
+| 📊 **Gain Visibility** | Monitor operational health with Observability Score metrics and best-practice recommendations |
+| 📈 **Data-Driven Decisions** | Leverage BI Analytics dashboards for executive reporting and trend analysis |
+
+---
+
 ## 📚 Table of Contents
 
 ### Cost Management
@@ -28,6 +39,17 @@ This wiki provides documentation on vBox features, integrations, and configurati
 
 ---
 
+## ✅ Prerequisites
+
+Before getting started with vBox, ensure you have:
+
+- **Azure subscription** with appropriate permissions to the resources you want to monitor
+- **Microsoft Entra ID** Global Administrator access (required for certain integrations)
+- **Microsoft Defender for Cloud** enabled on your subscriptions (for security features)
+- **Reader role** at the Management Group level (for AzGovViz integration)
+
+---
+
 ## 🚀 Getting Started
 
 1. **Enable features** — Configure desired capabilities (Security, Operations, Cost) on your Customer settings
@@ -40,3 +62,12 @@ This wiki provides documentation on vBox features, integrations, and configurati
 
 - [VIAcode vBox on GitHub](https://github.com/VIAcode/vBox)
 - [Microsoft Learn - Azure Best Practices](https://learn.microsoft.com/en-us/azure/architecture/framework/)
+- [Microsoft Defender for Cloud Documentation](https://learn.microsoft.com/en-us/azure/defender-for-cloud/)
+
+---
+
+## 🆘 Need Help?
+
+- 📧 **Email**: [support@viacode.com](mailto:support@viacode.com)
+- 🐛 **Report Issues**: [GitHub Issues](https://github.com/VIAcode/vBox/issues)
+- 🌐 **Website**: [viacode.com](https://www.viacode.com)
