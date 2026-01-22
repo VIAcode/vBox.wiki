@@ -1,11 +1,11 @@
-## What is "Observability Score" ?
-It is a KPI under the "Operations" pillar to reflect the current state of monitoring based on vBox best practices. The Observability Score ranges from 0% to 100% and is calculated using the status of key monitoring recommendations. 
+## What is "Observability Score"?
+It is a KPI under the "Operations" pillar that reflects the current state of monitoring based on vBox best practices. The Observability Score ranges from 0% to 100% and is calculated using the status of key monitoring recommendations.
 
 Each fully addressed recommendation—where no affected resources remain—contributes to the overall score, helping track implementation progress and monitoring maturity.
 
-## How it's calculated ?
-There are several Operations related recommendations that afect Observability Score which ranges from 0 to 100%
-They are grouped into Controls that must be fully completed to get Maximum Points and increase Observability Score %.
+## How Is It Calculated?
+There are several Operations-related recommendations that affect the Observability Score, which ranges from 0% to 100%.
+They are grouped into Controls that must be fully completed to earn Maximum Points and increase the Observability Score.
 
 ### Controls and Recommendations
 
@@ -21,26 +21,26 @@ They are grouped into Controls that must be fully completed to get Maximum Point
 | **8. Network**           | 6              | - Enable Traffic Analytics to view insights into traffic patterns across Azure resources <br> - Upgrade from NSG flow log to Virtual Network flow log <br> - Configure Connection Monitor for ExpressRoute Gateway <br> - Configure Connection Monitor for ExpressRoute |
 | **9. VM Health**         | 6              | - Install SQL best practices assessment on your SQL VM <br> - Enable Azure Virtual Machine Scale Set (VMSS) application health monitoring                                      |
 
-## How to get it ?
+## How to Get It
 
-Observability Score is part of Operations Assessment and will be calculated automatically against your infrasttructure when "Operations Features" setting is turned on on a Customer level.
+The Observability Score is part of Operations Assessment and will be calculated automatically against your infrastructure when the "Operations Features" setting is turned on at the Customer level.
 
 <img width="380" height="386" alt="image" src="https://github.com/user-attachments/assets/82b501e3-88ec-446f-8e40-934e3590dd0f" />
 
-## Where to see it ?
-### Operations Recommendations page
+## Where to See It
+### Operations Recommendations Page
 
-Very first KPI on the top panel shows current value and diff for the last 30 days for Observability Score. 
+The first KPI on the top panel shows the current value and the change over the last 30 days for the Observability Score.
 
 <img width="900" height="205" alt="image" src="https://github.com/user-attachments/assets/daed96e9-38e6-41d2-8f98-f36ecf394592" />
 
-It's possible to filter list of recommendations by selecting "Observability Score" scope , to see only recommendations that affect the score.
+You can filter the list of recommendations by selecting the "Observability Score" scope to see only recommendations that affect the score.
 
-Group recommendations by "Control" to see Potential Score Increase for each Control that shos how much it will impact the score once completed:
+Group recommendations by "Control" to see the Potential Score Increase for each Control, which shows how much it will impact the score once completed:
 
 <img width="900" height="484" alt="image" src="https://github.com/user-attachments/assets/adac5f19-3732-4f93-9977-1dc345f917b7" />
 
 ### Main Dashboard
-Dashboard contains line chart that shows historical changes of Observability Score value over time 
+The dashboard contains a line chart that shows historical changes in the Observability Score value over time.
 <img width="900" height="304" alt="image" src="https://github.com/user-attachments/assets/ea87fd07-850d-47f3-862b-e4b817538f73" />
 

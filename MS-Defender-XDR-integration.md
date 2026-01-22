@@ -14,9 +14,9 @@ Microsoft Defender XDR helps security teams protect and detect their organizatio
 * [App Governance](https://learn.microsoft.com/en-us/defender-cloud-apps/app-governance-manage-app-governance)
 * [Microsoft Purview Insider Risk Management](https://learn.microsoft.com/en-us/purview/insider-risk-management-solution-overview)
 
-With the integrated Microsoft Defender XDR solution, security professionals can stitch together the threat signals that each of these products receive and determine the full scope and impact of the threat; how it entered the environment, what it's affected, and how it's currently impacting the organization. Microsoft Defender XDR takes automatic action to prevent or stop the attack and self-heal affected mailboxes, endpoints, and user identities.ge. [Learn More](https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender)
+With the integrated Microsoft Defender XDR solution, security professionals can stitch together the threat signals that each of these products receive and determine the full scope and impact of the threat; how it entered the environment, what it's affected, and how it's currently impacting the organization. Microsoft Defender XDR takes automatic action to prevent or stop attacks and self-heal affected mailboxes, endpoints, and user identities. [Learn More](https://learn.microsoft.com/en-us/defender-xdr/microsoft-365-defender)
 
-**vBox** uses Defender XDR  as a one of a data source for CIS M365 Foundation Benchmark report to show relevant recommendations how to strengthen your MS Office 365 security.
+**vBox** uses Defender XDR as a data source for the CIS M365 Foundation Benchmark report to show relevant recommendations on how to strengthen your Microsoft 365 security.
 
 ## Enable MS Defender XDR integration:
 

@@ -1,7 +1,7 @@
-## Vulnerabilities recommendations
+## Vulnerabilities Recommendations
 vBox supports Defender for Cloud's recommendations related to vulnerabilities and secrets findings.
 
-Following recommendations were inverted so that each finding(check) inside it became separated recommendation in vBox:
+The following recommendations were inverted so that each finding (check) inside them became a separate recommendation in vBox:
 
 1. Azure Resource Manager deployments should have secrets findings resolved
 1. EDR configuration issues should be resolved on virtual machines
@@ -14,6 +14,6 @@ Following recommendations were inverted so that each finding(check) inside it be
 1. Vulnerabilities in security configuration on your Linux machines should be remediated (powered by Guest Configuration)
 1. Vulnerabilities in security configuration on your Windows machines should be remediated (powered by Guest Configuration)
 
-This allows more granular vulnerability issues addressing and transparent vBox task management.
+This allows for more granular vulnerability issue addressing and transparent vBox task management.
 
-Link to full list (~2000) of newly added recommendations : [Vulnerability-Findings-Recommendations.xlsx](https://github.com/VIAcode/vBox/blob/main/Docs/Security/Vulnerability-Findings-Recommendations.xlsx)
+Link to the full list (~2000) of newly added recommendations: [Vulnerability-Findings-Recommendations.xlsx](https://github.com/VIAcode/vBox/blob/main/Docs/Security/Vulnerability-Findings-Recommendations.xlsx)

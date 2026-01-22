@@ -1,9 +1,9 @@
 ## What is AzGovViz?
 Azure Governance Visualizer(**AzGovViz**) is a PowerShell based script that iterates through your Azure Tenant's Management Group hierarchy, starting from the root Management Group down to the Subscription, Resource Group and Resource level. It collects data from various Azure APIs including Azure ARM, Microsoft Graph and Storage. [Learn more](https://github.com/JulianHayward/Azure-MG-Sub-Governance-Reporting)
 
-**vBox** integrates execution of AzGovViz tool and presents it's output as a recommendations to improve your Operational Excellence.
+**vBox** integrates execution of the AzGovViz tool and presents its output as recommendations to improve your Operational Excellence.
 
-At current moment following **recommendations** could be potentially triggered as part of "Operations" pillar in vBox:
+Currently, the following **recommendations** can be triggered as part of the "Operations" pillar in vBox:
 
 * Review deprecated built-in policies
 * Review Orphaned Custom Policy definitions
@@ -18,7 +18,7 @@ At current moment following **recommendations** could be potentially triggered a
 * Review orphaned Managed Identities
 * Review external service principals
 
-Also list of azure resources(**inventory**) to further review:
+Additionally, the following Azure resources (**inventory**) are available for further review:
 * Policy inventories
 	* "Policy assignments"
 	* "Custom Policy definitions"
@@ -45,7 +45,7 @@ Also list of azure resources(**inventory**) to further review:
 Approve advanced application consent, see [Advanced Application Consent](https://github.com/VIAcode/vBox/wiki/Advanced-Application-Consent).
 
 ### Grant Management Group permission
-vBox needs read-only acces to a root management group in your tenant, please assign "Reader" role to  "Vbox Advanced Data Reader"  Service Principal created after accepting consent on a step [Grant Application permissions](https://github.com/VIAcode/vBox/wiki/AzGovViz-integration#grant-application-permissions)  on a root management group scope.
+vBox needs read-only access to the root management group in your tenant. Please assign the "Reader" role to the "vBox Advanced Data Reader" Service Principal created after accepting consent in the [Grant Application permissions](https://github.com/VIAcode/vBox/wiki/AzGovViz-integration#grant-application-permissions) step at the root management group scope.
 
 To assign the "Reader" role to a user or group at the Root Management Group level in Azure, follow these steps:
 
@@ -90,7 +90,7 @@ To assign the "Reader" role to a user or group at the Root Management Group leve
         
     *   In the **Assign access to** dropdown, choose **User, group, or service principal**.
         
-    *   Click on **Select members** and search for the "Vbox Advanced Data Reader" Service Principal.
+    *   Click on **Select members** and search for the "vBox Advanced Data Reader" Service Principal.
         
     *   Select the desired user or group and click **Select**.
         
